@@ -1,0 +1,310 @@
+export const LAW_CATEGORIES = [
+  'Barcha qonunlar',
+  'O‘zbekiston Respublikasi Konstitutsiyasi',
+  'Prezident farmonlari',
+  'Hukumat qarorlari',
+  'Vazirlik buyruqlari',
+  'Yo‘l harakati qoidalari',
+  'Mehnat kodeksi',
+  'Oila kodeksi',
+  'Soliq kodeksi',
+  "Ma'muriy javobgarlik",
+  'Fuqarolik qonunchiligi',
+  'Jinoyat qonunchiligi',
+  "Ta'lim qonunchiligi",
+  'Uy-joy qonunchiligi',
+];
+
+export const lawsData = [
+  {
+    id: 'konstitutsiya-2023',
+    title: 'O‘zbekiston Respublikasi Konstitutsiyasi (Yangi tahrir)',
+    number: 'O‘RQ-837-son (Referendum)',
+    approvalDate: '2023-04-30',
+    category: 'O‘zbekiston Respublikasi Konstitutsiyasi',
+    popular: true,
+    verifiedSource: true,
+    isDemoSummary: true,
+    sourceUrl: 'https://lex.uz/docs/-6445145',
+    sourceLabel: 'Lex.uz — Rasmiy matn',
+    shortDesc:
+      'O‘zbekiston Respublikasining Asosiy Qonuni. Inson huquq va erkinliklari, davlat boshqaruvi, sud hokimiyati va ijtimoiy davlat tamoyillarini belgilaydi.',
+    keyPoints: [
+      'O‘zbekiston — suveren, demokratik, huquqiy, ijtimoiy va dunyoviy davlat.',
+      'Insonning sha’ni va qadr-qimmati daxlsizdir va oliy qadriyat hisoblanadi.',
+      'Har kim bepul umumiy o‘rta ta’lim olish va malakali tibbiy xizmatdan foydalanish huquqiga ega.',
+      'Konstitutsiya oliy yuridik kuchga ega va mamlakatning butun hududida to‘g‘ridan-to‘g‘ri amal qiladi.',
+    ],
+    demoNote:
+      'Mazkur sahifadagi qisqacha sharh ma’lumot beruvchi namuna (demo) ko‘rinishida taqdim etilgan. Rasmiy va to‘liq moddalar matni Lex.uz bazasida joylashgan.',
+  },
+  {
+    id: 'mehnat-kodeksi-798',
+    title: 'O‘zbekiston Respublikasining Mehnat kodeksi',
+    number: 'O‘RQ-798-son',
+    approvalDate: '2022-10-28',
+    category: 'Mehnat kodeksi',
+    popular: true,
+    verifiedSource: true,
+    isDemoSummary: true,
+    sourceUrl: 'https://lex.uz/docs/-6257288',
+    sourceLabel: 'Lex.uz — Rasmiy matn',
+    shortDesc:
+      'Xodimlar va ish beruvchilar o‘rtasidagi mehnat munosabatlari, mehnat shartnomasi, ish vaqti, dam olish, ta’til va mehnat muhofazasini tartibga soladi.',
+    keyPoints: [
+      '2022-yil 28-oktabrda qabul qilingan va 2023-yil 30-apreldan kuchga kirgan.',
+      'Mehnat shartnomasi, sinov muddati va elektron mehnat daftarchasi tartiblarini belgilaydi.',
+      'Har yilgi asosiy mehnat ta’tilining eng kam davomiyligi — 21 kalendar kuni.',
+      'Mehnat nizolarini hal etish va xodimlarning ijtimoiy kafolatlarini o‘z ichiga oladi.',
+    ],
+    demoNote:
+      'Qisqacha sharh tanishuv (demo) maqsadida tuzilgan. Aniq huquqiy normalar uchun Lex.uz rasmiy hujjatiga murojaat qiling.',
+  },
+  {
+    id: 'soliq-kodeksi-599',
+    title: 'O‘zbekiston Respublikasining Soliq kodeksi (Yangi tahrir)',
+    number: 'O‘RQ-599-son',
+    approvalDate: '2019-12-30',
+    category: 'Soliq kodeksi',
+    popular: true,
+    verifiedSource: true,
+    isDemoSummary: true,
+    sourceUrl: 'https://lex.uz/docs/-4674902',
+    sourceLabel: 'Lex.uz — Rasmiy matn',
+    shortDesc:
+      'Mamlakat soliq tizimi, soliq turlari, soliq to‘lovchilarning huquq va majburiyatlari, soliq nazorati hamda imtiyozlarni belgilovchi asosiy kodeks.',
+    keyPoints: [
+      'Jismoniy shaxslardan olinadigan daromad solig‘i, mol-mulk, yer, QQS va foyda soliqlarini tartibga soladi.',
+      'Soliq hisobotlarini elektron shaklda taqdim etish va soliq nazorati turlarini belgilaydi.',
+      'Insofli soliq to‘lovchilar huquqlarini himoya qilish va soliq imtiyozlari tartibini o‘z ichiga oladi.',
+    ],
+    demoNote:
+      'Kodeksning qisqacha mazmuni demo ma’lumot sifatida berilgan; amaldagi stavkalar va moddalarni Lex.uz orqali tekshiring.',
+  },
+  {
+    id: 'yhq-vmq-172',
+    title: 'Yo‘l harakati qoidalarini tasdiqlash to‘g‘risida',
+    number: 'VMQ-172-son',
+    approvalDate: '2022-04-12',
+    category: 'Yo‘l harakati qoidalari',
+    popular: true,
+    verifiedSource: true,
+    isDemoSummary: true,
+    sourceUrl: 'https://lex.uz/docs/-5960012',
+    sourceLabel: 'Lex.uz — Rasmiy matn',
+    shortDesc:
+      'Haydovchilar, piyodalar va yo‘lovchilarning majburiyatlari, yo‘l belgilari, harakatlanish tezligi hamda xavfsizlik talablarini belgilovchi qaror.',
+    keyPoints: [
+      'Vazirlar Mahkamasining 2022-yil 12-apreldagi 172-son qarori bilan tasdiqlangan.',
+      'Yo‘l belgilari, chiziqlari, svetofor signallari va ustuvorlik qoidalarini belgilaydi.',
+      'Transport vositalarini boshqarishda xavfsizlik kamari, bolalar o‘rindig‘i va texnik talablarni nazarda tutadi.',
+    ],
+    demoNote:
+      'Ushbu sharh ma’lumotnoma (demo) xarakteriga ega. To‘liq qoidalar va ilovalar Lex.uz da e’lon qilingan.',
+  },
+  {
+    id: 'talim-qonuni-637',
+    title: '“Ta’lim to‘g‘risida”gi O‘zbekiston Respublikasining Qonuni',
+    number: 'O‘RQ-637-son',
+    approvalDate: '2020-09-23',
+    category: "Ta'lim qonunchiligi",
+    popular: true,
+    verifiedSource: true,
+    isDemoSummary: true,
+    sourceUrl: 'https://lex.uz/docs/-5013007',
+    sourceLabel: 'Lex.uz — Rasmiy matn',
+    shortDesc:
+      'Ta’lim sohasidagi davlat siyosatining asosiy prinsiplari, ta’lim turlari, ta’lim tashkilotlari maqomi va o‘quvchi-talabalar huquqlarini belgilaydi.',
+    keyPoints: [
+      'Maktabgacha, umumiy o‘rta, o‘rta maxsus, professional, oliy va oliy ta’limdan keyingi ta’limni qamrab oladi.',
+      'Masofaviy, dual va inklyuziv ta’lim shakllari qonuniy asosga ega.',
+      'Ta’lim tashkilotlarini litsenziyalash va akkreditatsiya qilish tartibini belgilaydi.',
+    ],
+    demoNote:
+      'Qisqacha sharh demo tarzida ko‘rsatilgan; rasmiy matn Lex.uz havolasida mavjud.',
+  },
+  {
+    id: 'oila-kodeksi-1998',
+    title: 'O‘zbekiston Respublikasining Oila kodeksi',
+    number: '607-I-son Qonun',
+    approvalDate: '1998-04-30',
+    category: 'Oila kodeksi',
+    popular: false,
+    verifiedSource: true,
+    isDemoSummary: true,
+    sourceUrl: 'https://lex.uz/docs/105670',
+    sourceLabel: 'Lex.uz — Rasmiy matn',
+    shortDesc:
+      'Nikoh tuzish va tugatish, er-xotinning mulkiy va shaxsiy huquqlari, ota-ona va bolalar munosabatlari hamda aliment majburiyatlarini tartibga soladi.',
+    keyPoints: [
+      'Nikohning ixtiyoriyligi va er-xotinning teng huquqliligini mustahkamlaydi.',
+      'Bolalarning huquq va manfaatlarini himoya qilish, farzandlikka olish va vasiylik tartibini belgilaydi.',
+      'Aliment to‘lash va undirish asoslarini o‘z ichiga oladi.',
+    ],
+    demoNote:
+      'Qisqacha sharh demo ma’lumotdir; barcha o‘zgartirishlar bilan amaldagi matn Lex.uz da.',
+  },
+  {
+    id: 'fuqarolik-kodeksi-1995',
+    title: 'O‘zbekiston Respublikasining Fuqarolik kodeksi',
+    number: '163-I-son (1-qism) / 256-I-son (2-qism)',
+    approvalDate: '1995-12-21',
+    category: 'Fuqarolik qonunchiligi',
+    popular: false,
+    verifiedSource: true,
+    isDemoSummary: true,
+    sourceUrl: 'https://lex.uz/docs/111189',
+    sourceLabel: 'Lex.uz — Rasmiy matn',
+    shortDesc:
+      'Mulk huquqi, bitimlar, shartnomalar, majburiyatlar, vorislik va intellektual mulk bilan bog‘liq fuqarolik-huquqiy munosabatlarni tartibga soladi.',
+    keyPoints: [
+      'Fuqarolar va yuridik shaxslar o‘rtasidagi mulkiy va shaxsiy nomulkiy munosabatlar asosi.',
+      'Oldi-sotdi, ijara, qarz, pudrat va xizmat ko‘rsatish shartnomalari qoidalarini belgilaydi.',
+      'Meros huquqi va zararni qoplash mexanizmlarini o‘z ichiga oladi.',
+    ],
+    demoNote:
+      'Qisqacha tavsif demo ko‘rinishda berilgan. Rasmiy matnni Lex.uz portalida o‘qing.',
+  },
+  {
+    id: 'jinoyat-kodeksi-1994',
+    title: 'O‘zbekiston Respublikasining Jinoyat kodeksi',
+    number: '2012-XII-son Qonun',
+    approvalDate: '1994-09-22',
+    category: 'Jinoyat qonunchiligi',
+    popular: false,
+    verifiedSource: true,
+    isDemoSummary: true,
+    sourceUrl: 'https://lex.uz/docs/111457',
+    sourceLabel: 'Lex.uz — Rasmiy matn',
+    shortDesc:
+      'Qaysi ijtimoiy xavfli qilmishlar jinoyat hisoblanishini, jinoiy javobgarlik asoslari va jazo tayinlash tartibini belgilovchi kodeks.',
+    keyPoints: [
+      'Qonuniylik, fuqarolarning qonun oldida tengligi, demokratizm va insonparvarlik prinsiplariga asoslanadi.',
+      'Jinoyatlar tasnifi va jazo tizimini belgilaydi.',
+      'Yarashuv instituti va javobgarlikdan ozod qilish asoslarini o‘z ichiga oladi.',
+    ],
+    demoNote:
+      'Tanishuv sharhi (demo). Amaldagi rasmiy matn va o‘zgartirishlar Lex.uz bazasida.',
+  },
+  {
+    id: 'mamuriy-kodeks-1994',
+    title: 'Ma’muriy javobgarlik to‘g‘risidagi kodeks (MJTK)',
+    number: '2015-XII-son Qonun',
+    approvalDate: '1994-09-22',
+    category: "Ma'muriy javobgarlik",
+    popular: true,
+    verifiedSource: true,
+    isDemoSummary: true,
+    sourceUrl: 'https://lex.uz/docs/97664',
+    sourceLabel: 'Lex.uz — Rasmiy matn',
+    shortDesc:
+      'Ma’muriy huquqbuzarlik turlari, jarima va boshqa ma’muriy jazo choralari hamda ma’muriy ishlarni ko‘rib chiqish tartibini belgilaydi.',
+    keyPoints: [
+      'Yo‘l harakati, ekologiya, jamoat tartibi, savdo va soliq sohasidagi ma’muriy huquqbuzarliklarni qamrab oladi.',
+      'Ma’muriy jarimalarni ixtiyoriy to‘lashda belgilangan chegirma tartiblarini nazarda tutadi.',
+      'Ma’muriy bayonnoma va qarorlar ustidan shikoyat qilish huquqini kafolatlaydi.',
+    ],
+    demoNote:
+      'Sharh demo maqsadida yozilgan. Jarima miqdorlari va moddalarni Lex.uz orqali tekshiring.',
+  },
+  {
+    id: 'uy-joy-kodeksi-1998',
+    title: 'O‘zbekiston Respublikasining Uy-joy kodeksi',
+    number: '713-I-son Qonun',
+    approvalDate: '1998-12-24',
+    category: 'Uy-joy qonunchiligi',
+    popular: false,
+    verifiedSource: true,
+    isDemoSummary: true,
+    sourceUrl: 'https://lex.uz/docs/106323',
+    sourceLabel: 'Lex.uz — Rasmiy matn',
+    shortDesc:
+      'Turar joylarga bo‘lgan mulk huquqi, uy-joy fondidan foydalanish, ijara va ko‘p kvartirali uylarni boshqarish munosabatlarini tartibga soladi.',
+    keyPoints: [
+      'Fuqarolarning uy-joyga bo‘lgan huquqlari va mulk daxlsizligini himoya qiladi.',
+      'Turar joyni ijaraga berish, almashtirish va kommunal xizmatlar tartibini belgilaydi.',
+    ],
+    demoNote:
+      'Qisqacha sharh demo xarakterga ega; to‘liq matn Lex.uz da joylashgan.',
+  },
+  {
+    id: 'prezident-farmon-id-6065',
+    title: '“O‘zbekiston Respublikasida identifikatsiya ID-kartalarni joriy etish chora-tadbirlari to‘g‘risida”gi Farmon',
+    number: 'PF-6065-son',
+    approvalDate: '2020-09-22',
+    category: 'Prezident farmonlari',
+    popular: false,
+    verifiedSource: true,
+    isDemoSummary: true,
+    sourceUrl: 'https://lex.uz/search/nat?query=PF-6065',
+    sourceLabel: 'Lex.uz — Hujjat qidiruvi',
+    shortDesc:
+      'Biometrik pasportlar o‘rniga identifikatsiya ID-kartalarini joriy etish va fuqarolarni ro‘yxatga olish tartibini raqamlashtirishga oid farmon.',
+    keyPoints: [
+      'O‘zbekiston Respublikasi fuqarosining identifikatsiya ID-kartasi to‘g‘risidagi nizomni tasdiqlagan.',
+      '2021-yil 1-yanvardan boshlab bosqichma-bosqich ID-karta berish tizimini yo‘lga qo‘ygan.',
+    ],
+    demoNote:
+      'Qisqacha ma’lumotnoma (demo). Farmonning to‘liq matni va ilovalari Lex.uz portalida mavjud.',
+  },
+  {
+    id: 'prezident-farmon-2030',
+    title: '“O‘zbekiston — 2030” strategiyasi to‘g‘risida (Tarixiy / yangilangan ma’lumot)',
+    number: 'PF-158-son (yangilangan)',
+    approvalDate: '2023-09-11',
+    category: 'Prezident farmonlari',
+    popular: false,
+    verifiedSource: true,
+    isDemoSummary: true,
+    sourceUrl: 'https://lex.uz/search/nat?query=PF-158',
+    sourceLabel: 'Lex.uz — Hujjat qidiruvi',
+    shortDesc:
+      'Ta’lim, tibbiyot, iqtisodiy o‘sish, ekologiya va adolatli davlat boshqaruvi yo‘nalishlaridagi strategik maqsadlarni belgilagan dasturiy hujjat.',
+    keyPoints: [
+      '2023-yil 11-sentabrda qabul qilingan strategik hujjat (2026-yilgi PF-21-son Farmon bilan yangi bosqichga o‘tkazilgan).',
+      'Inson salohiyatini rivojlantirish va ekologik barqarorlik ustuvor yo‘nalish sifatida belgilangan.',
+    ],
+    demoNote:
+      'Ma’lumotnoma sharhi (demo). Amaldagi tahrir va bog‘liq farmonlarni Lex.uz da tekshiring.',
+  },
+  {
+    id: 'hukumat-qarori-129',
+    title: '“O‘zbekiston Respublikasida identifikatsiya ID-kartalarini rasmiylashtirish va berish tizimini joriy etish chora-tadbirlari to‘g‘risida”gi qaror',
+    number: 'VMQ-129-son',
+    approvalDate: '2020-03-06',
+    category: 'Hukumat qarorlari',
+    popular: false,
+    verifiedSource: true,
+    isDemoSummary: true,
+    sourceUrl: 'https://lex.uz/search/nat?query=VMQ-129',
+    sourceLabel: 'Lex.uz — Hujjat qidiruvi',
+    shortDesc:
+      'ID-kartalarni rasmiylashtirish, berish va almashtirishning tashkiliy-texnik mexanizmlarini belgilovchi Vazirlar Mahkamasi qarori.',
+    keyPoints: [
+      'Davlat xizmatlari markazlari va ichki ishlar organlari orqali ID-karta berish jarayonini tartibga soladi.',
+      'Elektron chipdagi ma’lumotlar tarkibi va amal qilish muddatlarini belgilaydi.',
+    ],
+    demoNote:
+      'Qisqacha sharh demo tarzida berilgan; rasmiy matn Lex.uz bazasida.',
+  },
+  {
+    id: 'vazirlik-buyrugi-3718',
+    title: 'Ta’lim tizimi takomillashtirilishi munosabati bilan idoraviy normativ-huquqiy hujjatlarga o‘zgartirishlar kiritish to‘g‘risida',
+    number: 'Adliya ro‘yxat raqami № 3718',
+    approvalDate: '2025-12-01',
+    category: 'Vazirlik buyruqlari',
+    popular: false,
+    verifiedSource: true,
+    isDemoSummary: true,
+    sourceUrl: 'https://lex.uz/search/nat?query=3718',
+    sourceLabel: 'Lex.uz — Hujjat qidiruvi',
+    shortDesc:
+      'Adliya vazirligida davlat ro‘yxatidan o‘tkazilgan ta’lim tizimiga oid idoraviy buyruq va nizomlarga kiritilgan o‘zgartirishlar.',
+    keyPoints: [
+      '2025-yil 1-dekabrda davlat ro‘yxatidan o‘tkazilgan idoraviy normativ hujjat.',
+      'Vazirlik va idoralar buyruqlari Adliya vazirligida ro‘yxatdan o‘tkazilgach yuridik kuchga kiradi.',
+    ],
+    demoNote:
+      'Idoraviy hujjat namunasi sifatida ko‘rsatilgan (demo sharh). To‘liq matn Lex.uz da.',
+  },
+];

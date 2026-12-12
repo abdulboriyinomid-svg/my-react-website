@@ -1,0 +1,77 @@
+:root {
+  /* Uzbekistan National White & Blue Palette */
+  --bg-primary: #f8fafd;
+  --bg-secondary: #ffffff;
+  --bg-tertiary: #eef4fb;
+  --bg-elevated: #ffffff;
+  --bg-glass: rgba(255, 255, 255, 0.86);
+
+  --text-primary: #0b1f3a;
+  --text-secondary: #3b526e;
+  --text-muted: #647b96;
+  --text-inverse: #ffffff;
+
+  --brand-primary: #0066cc;
+  --brand-primary-hover: #0052a3;
+  --brand-secondary: #0099b5; /* Uzbekistan Flag Azure */
+  --brand-accent: #1eb53a; /* Uzbekistan Flag Green */
+  --brand-crimson: #ce1126; /* Uzbekistan Flag Crimson */
+  --brand-gold: #d97706;
+
+  --gradient-hero: linear-gradient(135deg, #022c5e 0%, #0055a5 52%, #0099b5 100%);
+  --gradient-brand: linear-gradient(135deg, #0066cc 0%, #0099b5 100%);
+  --gradient-soft: linear-gradient(180deg, #eff6ff 0%, #ffffff 100%);
+  --gradient-card: linear-gradient(145deg, #ffffff 0%, #f4f8ff 100%);
+
+  --border-color: #dce6f2;
+  --border-strong: #bfd2e8;
+
+  --shadow-xs: 0 1px 3px rgba(11, 31, 58, 0.05);
+  --shadow-sm: 0 4px 12px rgba(11, 31, 58, 0.06);
+  --shadow-md: 0 10px 30px rgba(0, 82, 163, 0.09);
+  --shadow-lg: 0 20px 45px rgba(2, 44, 94, 0.14);
+
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-full: 9999px;
+
+  --container-max: 1280px;
+  --nav-height: 76px;
+  --transition-fast: 0.18s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-base: 0.28s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+[data-theme='dark'] {
+  --bg-primary: #071222;
+  --bg-secondary: #0d1c33;
+  --bg-tertiary: #132847;
+  --bg-elevated: #11233e;
+  --bg-glass: rgba(13, 28, 51, 0.88);
+
+  --text-primary: #f0f6ff;
+  --text-secondary: #b7cae3;
+  --text-muted: #849ec0;
+  --text-inverse: #ffffff;
+
+  --brand-primary: #3b9eff;
+  --brand-primary-hover: #60b2ff;
+  --brand-secondary: #1ec3e0;
+  --brand-accent: #2cd44c;
+  --brand-crimson: #ef4444;
+  --brand-gold: #f59e0b;
+
+  --gradient-hero: linear-gradient(135deg, #041328 0%, #093066 55%, #006c84 100%);
+  --gradient-brand: linear-gradient(135deg, #2584eb 0%, #00a8c6 100%);
+  --gradient-soft: linear-gradient(180deg, #0a182d 0%, #071222 100%);
+  --gradient-card: linear-gradient(145deg, #10213b 0%, #0b182d 100%);
+
+  --border-color: #1e3557;
+  --border-strong: #2c4a75;
+
+  --shadow-xs: 0 1px 3px rgba(0, 0, 0, 0.25);
+  --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 12px 30px rgba(0, 0, 0, 0.38);
+  --shadow-lg: 0 22px 48px rgba(0, 0, 0, 0.5);
+}
